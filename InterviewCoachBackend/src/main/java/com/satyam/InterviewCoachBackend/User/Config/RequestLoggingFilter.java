@@ -1,4 +1,4 @@
-package com.satyam.InterviewCoachBackend.Config;
+package com.satyam.InterviewCoachBackend.User.Config;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

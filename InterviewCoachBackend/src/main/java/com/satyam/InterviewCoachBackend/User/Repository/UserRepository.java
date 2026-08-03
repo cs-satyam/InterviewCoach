@@ -1,6 +1,6 @@
-package com.satyam.InterviewCoachBackend.Repository;
+package com.satyam.InterviewCoachBackend.User.Repository;
 
-import com.satyam.InterviewCoachBackend.Model.User;
+import com.satyam.InterviewCoachBackend.User.Model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

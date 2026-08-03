@@ -1,8 +1,8 @@
-package com.satyam.InterviewCoachBackend.Controller;
+package com.satyam.InterviewCoachBackend.User.Controller;
 
-import com.satyam.InterviewCoachBackend.DTO.LoginRequest;
-import com.satyam.InterviewCoachBackend.DTO.RegisterRequest;
-import com.satyam.InterviewCoachBackend.Service.ServiceInterface.AuthService;
+import com.satyam.InterviewCoachBackend.User.DTO.LoginRequest;
+import com.satyam.InterviewCoachBackend.User.DTO.RegisterRequest;
+import com.satyam.InterviewCoachBackend.User.Service.ServiceInterface.AuthService;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

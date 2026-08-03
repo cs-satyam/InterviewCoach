@@ -1,4 +1,4 @@
-package com.satyam.InterviewCoachBackend.DTO;
+package com.satyam.InterviewCoachBackend.User.DTO;
 
 import lombok.Data;
 

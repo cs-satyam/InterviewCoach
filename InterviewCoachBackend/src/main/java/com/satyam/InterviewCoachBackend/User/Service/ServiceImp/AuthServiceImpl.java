@@ -1,12 +1,12 @@
-package com.satyam.InterviewCoachBackend.Service.ServiceImp;
+package com.satyam.InterviewCoachBackend.User.Service.ServiceImp;
 
-import com.satyam.InterviewCoachBackend.DTO.LoginRequest;
-import com.satyam.InterviewCoachBackend.DTO.RegisterRequest;
+import com.satyam.InterviewCoachBackend.User.DTO.LoginRequest;
+import com.satyam.InterviewCoachBackend.User.DTO.RegisterRequest;
 import com.satyam.InterviewCoachBackend.Exception.UserAlreadyExistsException;
 import com.satyam.InterviewCoachBackend.Exception.UserNotFoundException;
-import com.satyam.InterviewCoachBackend.Model.User;
-import com.satyam.InterviewCoachBackend.Repository.UserRepository;
-import com.satyam.InterviewCoachBackend.Service.ServiceInterface.AuthService;
+import com.satyam.InterviewCoachBackend.User.Model.User;
+import com.satyam.InterviewCoachBackend.User.Repository.UserRepository;
+import com.satyam.InterviewCoachBackend.User.Service.ServiceInterface.AuthService;
 import org.springframework.stereotype.Service;
 
 @Service
